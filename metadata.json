@@ -1,0 +1,7 @@
+{
+  "name": "MathMarker AI",
+  "description": "An intelligent math assignment grading system that uses Gemini to analyze scanned PDFs, mark solutions as a teacher, and generate detailed student marksheets.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
